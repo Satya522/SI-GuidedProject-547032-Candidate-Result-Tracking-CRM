@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <label>Candidate Result</label>
+    <nameField>
+        <displayFormat>RES-{0000}</displayFormat>
+        <label>Result ID</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Candidate Results</pluralLabel>
+    <sharingModel>ReadWrite</sharingModel>
+    <fields>
+        <fullName>Candidate_Name__c</fullName>
+        <label>Candidate Name</label>
+        <length>100</length>
+        <required>true</required>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Assignment_Marks__c</fullName>
+        <label>Assignment Marks (Max 30)</label>
+        <precision>5</precision>
+        <required>true</required>
+        <scale>2</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Midterm_Marks__c</fullName>
+        <label>Midterm Marks (Max 40)</label>
+        <precision>5</precision>
+        <required>true</required>
+        <scale>2</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Attendance_Marks__c</fullName>
+        <label>Attendance Marks (Max 30)</label>
+        <precision>5</precision>
+        <required>true</required>
+        <scale>2</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Total_Internal_Marks__c</fullName>
+        <label>Total Internal Marks</label>
+        <precision>5</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <type>Number</type>
+    </fields>
+    <fields>
+        <fullName>Grade__c</fullName>
+        <label>Grade</label>
+        <length>10</length>
+        <required>false</required>
+        <type>Text</type>
+    </fields>
+    <fields>
+        <fullName>Result_Status__c</fullName>
+        <label>Result Status</label>
+        <length>20</length>
+        <required>false</required>
+        <type>Text</type>
+    </fields>
+</CustomObject>
